@@ -13,12 +13,25 @@
 * Duchesse Anne "Hops", 6,9% (BZH)
 * Guinness Stout, 4,2% (IRL)
 * Cidre pression, 4,5% (BZH)
-* Bouteilles et cannettes: Guinness 0%, Brooklyn 0%, Dremwell 0%, ...
+* Bouteilles et cannettes:
+  * Sans alcool: Guinness 0%, Brooklyn 0%, Dremwell 0%, Pink Sun "Solstice" sour framboise 0% (BZH), Tête Haute blanche hibiscus 0% (BZH)
+  * Arvarus "Porter Baltique", 8% (BZH)
+  * Uncle "New Zealand Ale" red ale, 5,6% (BZH)
+  * Ouest Coast "Mister Gary" stout framboise cacao, 6% (BZH)
+  * ...
 
 + 5 becs craft tournants tous les mois:
 
 ## Wednesday TTOs !
 Tap take overs by local craft brewers
+
+* 05/11/26 TTO by [Kauri Brewery](https://www.kauribrewery.com/).
+  * SESSION IPA : Session IPA (3,7%)
+  * SAISON : Saison (6%)
+  * WEST COAST IPA : West Coast IPA (6,2%)
+  * IN THE MIX : Pale Ale, collab avec Sauvage (5,5%)
+
+<img src="https://static.wixstatic.com/media/93b316_3b9ddcecf99648f1a9392f10cf834ba9~mv2.png" alt="Kauri Brewery logo" width="300"/>
 
 * 16/09/26 TTO by L'écume sauvage [insta](https://www.instagram.com/brasserie_lecume_sauvage/)
   * 𝗙𝗔𝗖𝗘 𝗔̀ 𝗟’𝗔𝗠𝗘𝗥 : IPA (5 %)
