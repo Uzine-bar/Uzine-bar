@@ -31,7 +31,7 @@ Tap take overs by local craft brewers
   * WEST COAST IPA : West Coast IPA (6,2%)
   * IN THE MIX : Pale Ale, collab avec Sauvage (5,5%)
 
-<img src="https://static.wixstatic.com/media/93b316_3b9ddcecf99648f1a9392f10cf834ba9~mv2.png" alt="Kauri Brewery logo" width="300"/>
+<img src="https://static.wixstatic.com/media/93b316_3b9ddcecf99648f1a9392f10cf834ba9~mv2.png" alt="Kauri Brewery logo" width="150"/>
 
 * 16/09/26 TTO by L'écume sauvage [insta](https://www.instagram.com/brasserie_lecume_sauvage/)
   * 𝗙𝗔𝗖𝗘 𝗔̀ 𝗟’𝗔𝗠𝗘𝗥 : IPA (5 %)
@@ -40,12 +40,16 @@ Tap take overs by local craft brewers
   * 𝗟’𝗔𝗠𝗢𝗨𝗥 𝗔̀ 𝗟𝗔 𝗣𝗟𝗔𝗚𝗘 : DDH NEIPA (5,4%)
   * 𝗦𝗨𝗥 𝗧𝗔 𝗠𝗔𝗥𝗜𝗡𝗜𝗘̀𝗥𝗘 : Ambré à la galette de sarrasin (4,7%)
 
+<img src="https://lecumesauvage.fr/wp-content/uploads/2022/12/LOGO_NOIR-3.png" alt="L'écume sauvage logo" width="300"/>
+
 * 20/05/26 TTO by Horla [Insta](https://www.instagram.com/microbrasseriehorla/)
   * COLLAB AVEC KAURI : West Coast IPA (6,2 %)
   * SAISON DE PRINTEMPS : Grisette aux baies de Sichuan (4%)
   * RESSAC : Gose traditionnelle (4,3%)
   * SOUR ALE : Sour Citron/Gingembre) (4,5%)
   * CHERRY BOMB : Sour ale à la cerise (5,2%)
+
+<img src="https://www.bieresbretonnes.fr/wp-content/uploads/2021/05/logo-brasserie-horla-200x200-1.jpg" alt="Horla logo" width="300"/>
 
 * 15/04/26 TTO by Brume [Insta](https://www.instagram.com/p/DW3Wo_EDBro/)
   * VALDRADE : Neipa (6%)
@@ -54,6 +58,8 @@ Tap take overs by local craft brewers
   * BOIS VERMEIL : Amber Ale (6%)
   * BRUME DES FOINS : Pale Ale (5%)
 
+<img src="https://www.bieresbretonnes.fr/wp-content/uploads/2023/04/logo-brasserie-brume-200x200-1.jpg" alt="Brume logo" width="300"/>
+
 * 18/03/26 TTO by Choque x Octa
   * VORTEX : Dark Sour (5%) bière collab' Octa/Choque
   * ARCUS³ : Triple IPA (10%)
@@ -61,6 +67,8 @@ Tap take overs by local craft brewers
   * ZINZIN : Gose Sarrasin (5,2%)
   * TWISTER : Double NZ IPA (7,5%)
   
+<img src="https://static.wixstatic.com/media/761fba_604aa24e9995468eb488c1a502a5df18~mv2.png" alt="Choque logo" width="150"/> <img src="https://www.bieresbretonnes.fr/wp-content/uploads/2023/10/logo-brasserie-octa-200x200-1.jpg" alt="Octa logo" width="150"/>
+
 * 04/02/26 TTO by [Torr Penn](https://brasserie-torrpenn.com/). 
   * RAINBOW : New Zealand IPA (5,8%)
   * COLLAB avec 90 BPM : Sour (4,7%)
@@ -68,11 +76,15 @@ Tap take overs by local craft brewers
   * WHEAT ALE (5%)
   * NEIPA au blé noir (5,5%)
 
+<img src="https://brasserie-torrpenn.com/wp-content/uploads/2026/08/cropped-torr-penn-favicon-512x512-1-270x270.png" alt="Torr Penn logo" width="300"/>
+
 * 14/01/26 TTO by [Alchimistes Ivres](https://www.alchimistes-ivres.com). 
   * ORENDIL : Hazy IPA (7,2%)
   * GULD'HOP : Session IPA (3,4%)
   * PÊCHER MORTEL : Pastry Sour Pêche et Poivre de Timut (4,1%)
   * East Coast IPA (5,3%)
+
+<img src="https://static.wixstatic.com/media/7105ac_93b1b726ee2f46c5b1903af294f4cd5e~mv2.png" alt="Alchimistes Ivres logo" width="300"/>
 
 <img src="TTO_seal.png" alt="drawing" width="300"/>
 
