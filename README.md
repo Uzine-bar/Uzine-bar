@@ -25,6 +25,16 @@
 ## Wednesday TTOs !
 Tap take overs by local craft brewers
 
+ * 02/12/26 TTO by [Brasserie Merlin](https://shop.merlin.beer/).                                                                                                 
+       * PALE ALE : L'Œil du dragon (6%)                                                                                                                              
+       * BERLINER WEISSE : Fluffy (4%)                                                                                                                                
+       * NEIPA : Acqua di luppolo (6%)                                                                                                                                
+       * IPA : Wave (6%)                                                                                                                                              
+       * TRIPLE : Triple Salto (8,5%)                                                                                                                                 
+                                                                                                                                                                      
+     <img src="https://shop.merlin.beer/wp-content/uploads/2025/05/logo.png" alt="Brasserie Merlin logo" width="300"/>                                                
+                          
+
 * 05/11/26 TTO by [Kauri Brewery](https://www.kauribrewery.com/).
   * SESSION IPA : Session IPA (3,7%)
   * SAISON : Saison (6%)
